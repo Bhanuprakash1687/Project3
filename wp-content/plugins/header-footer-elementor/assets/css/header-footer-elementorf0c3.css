@@ -1,0 +1,84 @@
+.footer-width-fixer {
+    width: 100%;
+}
+
+/* Container fix for genesis themes */
+
+.ehf-template-genesis.ehf-header .site-header .wrap,
+.ehf-template-genesis.ehf-footer .site-footer .wrap,
+.ehf-template-generatepress.ehf-header .site-header .inside-header {
+    width: 100%;
+    padding: 0;
+    max-width: 100%;
+}
+
+/* Container fix for generatepress theme */
+
+.ehf-template-generatepress.ehf-header .site-header,
+.ehf-template-generatepress.ehf-footer .site-footer {
+    width: 100%;
+    padding: 0;
+    max-width: 100%;
+    background-color: transparent !important; /* override generatepress default white color for header */
+}
+
+.bhf-hidden {
+    display: none
+}
+
+/* Fix: Header hidden below the page content */
+.ehf-header #masthead {
+	z-index: 99;
+    position: relative;
+}
+
+.baluhub-secure-label {
+    display: inline-block;
+    margin-left: 12px;
+    vertical-align: middle;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+img[src*="logo-kryphos.png"] {
+    content: url("../../../../uploads/sites/10/2026/05/logo-1.png?v=20260828");
+}
+
+.elementor-widget-image[data-id="13f68eaf"] .baluhub-secure-label {
+    order: 2;
+}
+
+.elementor-widget-image[data-id="13f68eaf"]:not(:has(.baluhub-secure-label))::after {
+    content: "BALUHUB.SECURE";
+    display: inline-block;
+    margin-left: 12px;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+.jkit-nav-identity-panel .jkit-nav-site-title::after {
+    content: "BALUHUB.SECURE";
+    display: inline-block;
+    margin-left: 12px;
+    vertical-align: middle;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.elementor-widget-image[data-id="13f68eaf"],
+.jkit-nav-identity-panel .jkit-nav-site-title {
+    display: flex;
+    align-items: center;
+}
+
